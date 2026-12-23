@@ -1,0 +1,2 @@
+# sidelist
+SideStore Custom list
